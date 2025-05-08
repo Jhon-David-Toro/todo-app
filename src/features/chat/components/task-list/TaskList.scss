@@ -1,0 +1,24 @@
+@use "@styles/utils";
+
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    gap: utils.pxToRem(16px);
+    overflow-y: auto;
+    height: utils.pxToRem(400px);
+    scrollbar-width: thin;
+    scrollbar-color: utils.$light-gray-alt utils.$alabaster;
+
+    &::-webkit-scrollbar {
+        width: utils.pxToRem(8px);
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background-color: utils.$light-gray-alt;
+        border-radius: utils.pxToRem(4px);
+    }
+}
+
+.chat-empty {
+    text-align: center;
+}
